@@ -1,0 +1,3 @@
+**MEPFeatX** requires three MathWorks products: MATLAB, Signal Processing Toolbox, and Statistics and Machine learning Toolbox. In addition, running this package requires a system with Intel core i3 or higher, and with the minimum amount of RAM 8GB.
+
+The current version of the package is written in MATLAB R2022b, and verified in R2018b, R2019b, R2021b, R2022b. No error is expected in other MATLAB versions between R2018b to R2022b, as no change expected in the required dependencies in these versions.
