@@ -1,4 +1,4 @@
-`extract_features.m` is capable of extracting MEP features and their visuals, yet for specific studies, you might need more visuals and information for specific studies, such as in repetition suppression (RS) or intra cortical inhibition/facilitation using paired-pulse TMS. Therefore, *MEPFeatX* provides you `extract_features_[protocol].m` scripts, which are tailored for a specific protocols. Below are the guidance on how to implement these scripts on the provided samples and further analysis.
+`extract_features.m` is capable of extracting MEP features and their visuals, yet you may need more visuals and information for specific studies, such as in repetition suppression (RS) or intra cortical inhibition/facilitation using paired-pulse TMS. Therefore, **MEPFeatX** provides you `extract_features_[protocol].m` scripts, which are tailored for a specific protocols. Below are the guidance on how to implement these scripts on the provided samples and further analysis.
 
 ***
 

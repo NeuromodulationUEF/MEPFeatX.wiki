@@ -13,5 +13,3 @@ verify_functionality
 diary off
 ```
 
-
-

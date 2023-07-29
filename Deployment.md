@@ -2,7 +2,7 @@ To help you with utilizing **MEPFeatX** in your analysis pipeline, a suggested w
 
 ![workflow](figures/workflow.png)
 
-> Please ensure the system meet the [System requirements](obsidian://open?vault=MEPFeatX.wiki&file=System%20requirements) for running **MEPFeatX**.
+> Please ensure the system meet the [System requirements](https://github.com/NeuromodulationUEF/MEPFeatX/wiki/System-requirements) for running **MEPFeatX**.
 
 To deploy this package, first edit `dir_root` variable in `main.m` to the current location of the package.
 
@@ -10,7 +10,7 @@ To deploy this package, first edit `dir_root` variable in `main.m` to the curren
   dir_root = 'D:\MEPanalyzer\';
 ```
 
-The package must first be verified before using a new system. Refer to [Package verification](obsidian://open?vault=MEPFeatX.wiki&file=Package%20verification) for more details.
+The package must first be verified before using a new system. Refer to [Package verification](https://github.com/NeuromodulationUEF/MEPFeatX/wiki/Package-verification) for more details.
 
 Configuration parameters, such as sampling frequency and visualization parameters, must also be customized according to your study. Afterwards, you can proceed on extracting MEP features and perform further analysis.
 
@@ -37,7 +37,7 @@ extract_features_[protocol](config, file_name)
 
 * Output: All outputs of this function are saved to the *analysis_xxxxxx/* folder.
   * features:   saved in MAT-files under the *features/* subfolder, and
-  * figures:    saved in PNG-files under *figures/[file_name]* subfolders
+  * figures:    saved in PNG-files under *figures/file_name* subfolders
 
 ***
 
@@ -138,7 +138,7 @@ diary off
 
 The above code demonstrates how to implement **MEPFeatX** to extract MEP features from a set of datasets, which are listed in the metadata table. The code has been written such that it can run in parallel mode using `parfor`, which is particularly useful when you try to plot MEPs from a large sample set.
 
-MEPFeatX provides templates for a number of specific protocols, such as long-interval intracortical inhibition (LICI) and repetition suppression (RS). You can find detail explanation on these templates in [Use cases].
+**MEPFeatX** provides templates for a number of specific protocols, such as long-interval intracortical inhibition (LICI) and repetition suppression (RS). You can find detail explanation on these templates in [Use cases](https://github.com/NeuromodulationUEF/MEPFeatX/wiki/Use-cases).
 
 Then, the script `create_feature_table.m` combines all the feature sets located in *analysis_xxxxxx/features/* folder into a comprehensive table, which can be used later for further analysis.
 
