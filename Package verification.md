@@ -8,6 +8,7 @@ After downloading, first change the variable `dir_root` in `main.m` to the curre
 %% Verify the toolbox before the first use
 disp(repmat('=', 1, 100))
 config = make_config(dir_root);
+time_now = char(datetime('now', 'Format', 'yyyyMMdd_HHmmSS'));
 diary([config.path_ref 'verifying_MEPFeatX_' time_now '.txt'])
 verify_functionality
 diary off
