@@ -2,7 +2,7 @@ To help you with utilizing **MEPFeatX** in your analysis pipeline, a suggested w
 
 ![workflow](figures/workflow.png)
 
-> Please ensure the system meet the [System requirements](https://github.com/NeuromodulationUEF/MEPFeatX/wiki/System-requirements) for running **MEPFeatX**.
+> Please ensure the system meets [System requirements](https://github.com/NeuromodulationUEF/MEPFeatX/wiki/System-requirements) for running **MEPFeatX**.
 
 To deploy this package, first edit `dir_root` variable in `main.m` to the current location of the package.
 
@@ -14,9 +14,9 @@ The package must first be verified before using a new system. Refer to [Package 
 
 Configuration parameters, such as sampling frequency and visualization parameters, must also be customized according to your study. Afterwards, you can proceed on extracting MEP features and perform further analysis.
 
-In addition, the main script provides the template to perform feature extraction on one dataset, or all dataset in the *data/* folder. Extracted features and figures are saved to the *analysis_xxxxxx/* folder, while logs of each extraction run are saved to the *logs/* folder. Refer to [Feature extraction](#Feature%20extraction) for more details.
+In addition, `main.m` provides code chunks to perform feature extraction on one dataset, or all dataset in the *data/* folder. Extracted features and figures are saved to the *analysis_xxxxxx/* folder, while logs of each run are saved to the *logs/* folder. Refer to [Feature extraction](#Feature%20extraction) for more details.
 
-Finally, `create_feature_table.m` script will combine these features file with metadata table provided along with the package, and create a table that the user can use for further analysis. For example, `plot_feature_boxplots.m` script will visualize the boxplots of each feature based on predefined categories.  **MEPFeatX** package contains also R notebooks on the analysis for specific paradigms. Refer to [Further analysis](#Further%20analysis) for more details.
+Finally, `create_feature_table.m` will collect all feature files, and combine them with the metadata table to construct a table that the user can use for further analysis. For example, `plot_feature_boxplots.m`  will visualize boxplots of each feature based on predefined categories.  **MEPFeatX** package contains also R notebooks on the analysis for specific paradigms. Refer to [Further analysis](#Further%20analysis) for more details.
 
 ***
 # Feature extraction
@@ -24,15 +24,15 @@ Finally, `create_feature_table.m` script will combine these features file with m
 ```MATLAB
 extract_features_[paradigm](config, file_name)
 ```
-`extract_features.m` and `extract_features_[paradigm].m` functions extract MEP features from the input dataset. It first visualizes the whole dataset, and then extracts features, visualizes and saves figures to the *analysis_xxxxxx*/ folder.
+`extract_features.m` and `extract_features_[paradigm].m` functions extract MEP features from the input dataset. It first visualizes the whole dataset, extracts features, visualizes and saves figures to the *analysis_xxxxxx*/ folder.
 
 * Notes:
-  * This function create new directories to save outputs based on the file name. 
+  * This function creates new directories to save outputs based on the file name. 
   * MEP dataset should have rows as samples, and column as a stack of trials.
   * The length of time *t* must be equal to the number of samples in response. If not, either re-config *t* in `get_threshold_value.m`, or prepare MEP dataset to desired length.
 
 * Inputs:
-  * config:     config file for controlling the feature extraction
+  * config:     configuration file for controlling the feature extraction
   * file_name:  MEP dataset either in MAT-file or ASCII-file.
 
 * Output: All outputs of this function are saved to the *analysis_xxxxxx/* folder.

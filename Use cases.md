@@ -20,9 +20,10 @@ extract_features_LICI(config, file_name)
 ```
 ![LICI](figures/LICI_mainPlot.png)
 
-`extract_features_LICI.m` is the modified script of `extract_features.m` for long-interval cortical inhibition (LICI) sequences. This sample dataset contains 20 bursts, each has two pulses. The script first groups and visualizes the first pulses and the second pulses, then extracts and visualizes features.
+`extract_features_LICI.m` is the modified script of `extract_features.m` for long-interval cortical inhibition (LICI) sequences. This sample dataset contains 20 bursts, each has two pulses, 100 ms apart. The script first groups and visualizes the first pulses and the second pulses, then extracts and visualizes features.
  
->Notes:  Pulse order and pulse group should be edited according to the LICI protocol if different.
+>- Pulse order and pulse group should be edited according to the LICI protocol if different.
+>- In analysis of RS sequences and pair-pulse TMS, such as LICI, if the first pulse is failed to elicit any response, the whole group must be discarded.
 
 ***
 # Feature extraction for RS sequences
@@ -31,7 +32,7 @@ extract_features_RS(config, file_name)
 ```
 ![RS](figures/RS_mainPlot.png)
 
-`extract_features_RS` is the modified `extract_features.m` for repetition supression (RS) sequences. The sample dataset contains 20 bursts, each has four pulses at 120% rMT delivered 1 s apart.  The script first groups and visualizes the first pulses and the second pulses, then extracts and visualizes features.
+`extract_features_RS.m` is the modified `extract_features.m` for repetition suppression (RS) sequences. The sample dataset contains 20 bursts, each has four pulses at 120% rMT delivered 1 s apart.  The script first groups and visualizes the first pulses and the later pulses, then extracts and visualizes features.
 
 >Notes:
 >- Pulse order and pulse group should be edited according to the stimulation protocol. 
@@ -44,5 +45,5 @@ extract_features_RS(config, file_name)
 extract_features_SICF(config, file_name)
 ```
 ![SICF](figures/SICF_mainPlot.png)
-`extract_features_SICF` is the modified `extract_features.m` for short-interval cortical facilitation (SICF) sequences. There are three sample SICF datasets. Each contains 20 bursts, each has two pulses at delivered 1.4-7.0 ms apart. The script first groups and visualizes the first pulses and the second pulses, then extracts and visualizes features.
+`extract_features_SICF.m` is the modified `extract_features.m` for short-interval cortical facilitation (SICF) sequences. There are three sample SICF datasets. Each contains 20 bursts, each has two pulses at delivered 1.4-7.0 ms apart. The script first visualizes the all MEPs in the dataset, then extracts and visualizes features.
 
