@@ -1,6 +1,6 @@
 Welcome to the **MEPFeatX** wiki! **MEPFeatX** is a MATLAB package written for automated and comprehensive feature extraction for motor-evoked potentials (MEPs) in transcranial magnetic stimulation (TMS). This package aids the research work related to MEPs by automatically extracting important MEP features, allowing its users to evaluate the responses reliably, and integrate its functions in their own analysis. The package was verified on MEPs recorded in multiple different stimulation paradigms and has been implemented in our studies.
 
-This user guide provides detailed instructions on verification of the package functionality, perform feature extractions, and utilizing **MEPFeatX** in several use cases. Sample datasets and primed templates for feature extraction are also described in the wiki. Refer to [Deployment](https://github.com/NeuromodulationUEF/MEPFeatX/wiki/Deployment) for more details.
+This user guide provides detailed instructions on verification of the package functionality, perform feature extractions, and utilizing **MEPFeatX** in several use cases. Sample datasets and primed templates for feature extraction are also described in the wiki. Refer to [Getting started](https://github.com/NeuromodulationUEF/MEPFeatX/wiki/Getting-started) and [Deployment](https://github.com/NeuromodulationUEF/MEPFeatX/wiki/Deployment) for more details.
 
 ![Features](figures/MEP_sample.png)
 
